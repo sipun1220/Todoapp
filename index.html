@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-scene" aria-hidden="true">
+    <div class="bg-orb bg-orb-a"></div>
+    <div class="bg-orb bg-orb-b"></div>
+    <div class="bg-cube">
+        <span class="face face-front"></span>
+        <span class="face face-back"></span>
+        <span class="face face-right"></span>
+        <span class="face face-left"></span>
+        <span class="face face-top"></span>
+        <span class="face face-bottom"></span>
+    </div>
+    <div class="bg-ring"></div>
+</div>
+<main class="app-shell">
+    <section class="todo-card" aria-label="Todo app">
+        <p class="eyebrow">Daily planning</p>
+        <h1>Todo App</h1>
+        <p class="subtitle">Capture tasks quickly and clear them out when they are done.</p>
+
+        <div class="todo-form">
+            <input type="text" placeholder="Enter a new todo..." id="todo-input" aria-label="New todo">
+            <button id="add-btn">Add Task</button>
+        </div>
+
+        <ul id="todo-list">
+            <li>Eat<button class="delete-btn">Delete</button></li>
+            <li>Sleep<button class="delete-btn">Delete</button></li>
+            <li>Run<button class="delete-btn">Delete</button></li>
+        </ul>
+    </section>
+</main>
+    
+   <script src="app.js"></script>
+</body>
+</html>
